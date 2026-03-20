@@ -1,0 +1,45 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="WideWorldImporters_StarSchema_Rein" id="0">
+    <mxGraphModel dx="2066" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fact" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;Faktentabelle&lt;br&gt;FaktBestellung&lt;br&gt;--------------------&lt;br&gt;BestellID (PK)&lt;br&gt;ProduktID (FK)&lt;br&gt;KundenID (FK)&lt;br&gt;VerkaeuferID (FK)&lt;br&gt;LagerID (FK)&lt;br&gt;ZeitID (FK)&lt;div&gt;&lt;br&gt;Menge&lt;br&gt;Einzelpreis&lt;br&gt;Umsatz&lt;/div&gt;" style="shape=swimlane;whiteSpace=wrap;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;startSize=90;" parent="1" vertex="1">
+          <mxGeometry x="299" y="260" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="dimZeit" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Dimensionstabelle&lt;/span&gt;&lt;/div&gt;DimZeit&lt;br&gt;--------------------&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;ZeitID (PK)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Tag&lt;br&gt;Woche&lt;br&gt;Monat&lt;br&gt;Jahr&lt;/div&gt;" style="shape=swimlane;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=0;whiteSpace=wrap;html=1;startSize=30;" parent="1" vertex="1">
+          <mxGeometry x="50" y="100" width="170" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeZeit" style="endArrow=blockThin;html=1;strokeColor=#6c8ebf;" parent="1" source="dimZeit" target="fact" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dimKunde" value="&lt;br&gt;&lt;br&gt;&lt;div&gt;Dimensionstabelle&lt;br&gt;DimKunde&lt;br&gt;--------------------&lt;br&gt;&lt;div&gt;KundenID (PK)&lt;/div&gt;&lt;div&gt;&lt;br&gt;Name&lt;/div&gt;&lt;div&gt;Strasse&lt;br&gt;Stadt&lt;/div&gt;&lt;div&gt;Bundesstaat&lt;/div&gt;&lt;/div&gt;" style="shape=swimlane;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=0;whiteSpace=wrap;html=1;startSize=20;" parent="1" vertex="1">
+          <mxGeometry x="600" y="110" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeKunde" style="endArrow=blockThin;html=1;strokeColor=#6c8ebf;" parent="1" source="dimKunde" target="fact" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dimProdukt" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;Dimensionstabelle&lt;br&gt;DimProdukt&lt;br&gt;--------------------&lt;/div&gt;&lt;br&gt;&lt;div&gt;ProduktID (PK)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Produktname&lt;/span&gt;&lt;/div&gt;&lt;div&gt;Kategorie&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="shape=swimlane;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=0;whiteSpace=wrap;html=1;startSize=30;" parent="1" vertex="1">
+          <mxGeometry x="35" y="490" width="200" height="120" as="geometry">
+            <mxRectangle x="50" y="490" width="140" height="130" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edgeProdukt" style="endArrow=blockThin;html=1;strokeColor=#6c8ebf;" parent="1" source="dimProdukt" target="fact" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dimVerkaeufer" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Dimensionstabelle&lt;br&gt;DimVerkaeufer&lt;br&gt;--------------------&lt;br&gt;VerkaeuferID (PK)&lt;br&gt;&lt;br&gt;&lt;div&gt;Vorname&lt;br&gt;Nachname&lt;br&gt;Email&lt;br&gt;Telefon&lt;/div&gt;" style="shape=swimlane;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=0;whiteSpace=wrap;html=1;startSize=20;" parent="1" vertex="1">
+          <mxGeometry x="595" y="500" width="180" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeVerkaeufer" style="endArrow=blockThin;html=1;strokeColor=#6c8ebf;" parent="1" source="dimVerkaeufer" target="fact" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dimLager" value="&lt;div&gt;Dimensionstabelle&lt;br&gt;DimLager&lt;br&gt;--------------------&lt;/div&gt;&lt;br&gt;LagerID (PK)&lt;div&gt;&lt;br&gt;&lt;div&gt;Lagername&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="shape=swimlane;fillColor=#ffe6cc;strokeColor=#d79b00;rounded=0;whiteSpace=wrap;html=1;startSize=30;" parent="1" vertex="1">
+          <mxGeometry x="329" y="690" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeLager" style="endArrow=blockThin;html=1;strokeColor=#6c8ebf;" parent="1" source="dimLager" target="fact" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

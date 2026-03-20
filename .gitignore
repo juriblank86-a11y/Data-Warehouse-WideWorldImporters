@@ -1,0 +1,6 @@
+Präsentation/
+*.docx
+*.bkp
+.idea/
+.venv/
+__pycache__/
